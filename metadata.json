@@ -1,0 +1,6 @@
+{
+  "name": "Remix: SonicStream",
+  "description": "A high-fidelity Spotify track and playlist metadata extractor and downloader utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
